@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { categoryFilters, journalTabs, sourceFilters } from '$lib/journal/journal-config.js';
-	import { journalController } from '$lib/journal/journal-controller.svelte.js';
+	import { categoryFilters, journalTabs, sourceFilters } from '#lib/journal/journal-config.js';
+	import { journalController } from '#lib/journal/journal-controller.svelte.js';
 </script>
 
 <div class="journal-toolbar">

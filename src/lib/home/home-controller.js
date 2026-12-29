@@ -1,7 +1,7 @@
 
 // @ts-nocheck
 // Tour (Main) page controller. Canvas rendering lives in BlackHoleEngine / BlackHole.svelte.
-import { BlackHoleEngine } from '$lib/ui/blackhole-engine.js';
+import { BlackHoleEngine } from '#lib/ui/blackhole-engine.js';
 
 export class HomeController extends BlackHoleEngine {
 constructor(state) {

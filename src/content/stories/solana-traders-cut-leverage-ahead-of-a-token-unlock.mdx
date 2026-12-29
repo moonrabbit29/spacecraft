@@ -1,0 +1,74 @@
+---
+title: 'Solana traders cut leverage ahead of a token unlock'
+summary: 'Traders closed borrowed positions before new tokens reach the market, which leaves fewer people to be forced out.'
+topic: 'Altcoins'
+coin: 'SOL'
+date: '2026-01-31'
+image: '/stories/sol-unlock.webp'
+brief:
+  - 'Traders closed many borrowed bets this week.'
+  - 'New tokens reach the market in a few days.'
+  - 'Fewer borrowed bets means a smaller chance of a chain reaction.'
+figures:
+  columns: ['Now', 'Before']
+  rows:
+    - label: 'Open borrowed positions'
+      now: '$4.1B'
+      before: '$5.6B'
+    - label: 'Cost of holding a long'
+      now: '0.004%'
+      before: '0.011%'
+    - label: 'Forced closures'
+      now: '$38M'
+      before: '$96M'
+outcomes:
+  - when: 'New tokens are sold slowly'
+    then: 'The market takes them in, and traders start to come back.'
+  - when: 'New tokens are sold at once'
+    then: 'With few buyers waiting, the price could fall quickly.'
+  - when: 'Holders stake instead of selling'
+    then: 'The unlock passes quietly and the worry fades.'
+---
+
+<script>
+	import { Chart, Fact, Numbers, Outcomes, Question } from '#lib/design/story/index.js';
+</script>
+
+## What happened
+
+Traders on Solana are stepping back before the date. The total value of open borrowed positions fell for five days in a row, while the price slipped only a little.
+
+Most of that looks planned. Traders closed positions themselves instead of being forced out, so there was no sudden drop.
+
+<Chart />
+
+## By the numbers
+
+<Numbers />
+
+## Why it matters
+
+It lowers the risk of a sudden chain of forced sales. It also means fewer buyers are waiting underneath.
+
+When too many people borrow to bet the same way, one drop can push them all out together. Closing early takes that fuel away.
+
+<Fact>
+	An unlock is a date set long in advance. It is the first day that early team members and investors
+	are allowed to sell their tokens.
+</Fact>
+
+## What could happen next
+
+<Outcomes />
+
+See how fast the new tokens are sold in the first two days. Slow selling would be good news.
+
+## Questions
+
+<Question ask="What does leverage mean?">
+	Trading with borrowed money. It makes gains bigger, and it makes losses bigger too.
+</Question>
+
+<Question ask="Does an unlock always push the price down?">
+	No. If everyone expects it, much of the selling happens before the date.
+</Question>

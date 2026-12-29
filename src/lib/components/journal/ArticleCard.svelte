@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { JournalArticle } from '$lib/journal/journal-config.js';
-	import { journalController } from '$lib/journal/journal-controller.svelte.js';
+	import type { JournalArticle } from '#lib/journal/journal-config.js';
+	import { journalController } from '#lib/journal/journal-controller.svelte.js';
 
 	let { article }: { article: JournalArticle } = $props();
 	let showImpact = $state(false);

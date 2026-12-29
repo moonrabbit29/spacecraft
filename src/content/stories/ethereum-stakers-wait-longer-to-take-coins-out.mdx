@@ -1,0 +1,71 @@
+---
+title: 'Ethereum stakers wait longer to take coins out'
+summary: 'The line to withdraw staked ETH has grown, so people who leave now wait longer for their coins.'
+topic: 'Ethereum'
+coin: 'ETH'
+date: '2026-01-30'
+image: '/stories/stake-line.webp'
+brief:
+  - 'The line to withdraw staked ETH has grown.'
+  - 'People who leave now wait longer.'
+  - 'A long line can mean selling, or only a move.'
+figures:
+  columns: ['Now', 'Before']
+  rows:
+    - label: 'Waiting time'
+      now: '9 days'
+      before: '3 days'
+    - label: 'ETH in the line'
+      now: '520K'
+      before: '160K'
+    - label: 'Total ETH staked'
+      now: '35.8M'
+      before: '36.1M'
+outcomes:
+  - when: 'Coins go to exchanges'
+    then: 'Selling is likely.'
+  - when: 'Coins are staked again'
+    then: 'It was only a change of provider.'
+  - when: 'The line gets shorter'
+    then: 'The rush is over.'
+---
+
+<script>
+	import { Chart, Fact, Numbers, Outcomes, Question } from '#lib/design/story/index.js';
+</script>
+
+## What happened
+
+More people asked to take their ETH out this week than the network lets through in a day, so a line has formed.
+
+The network does this on purpose. Letting everyone out at once could make it less secure.
+
+<Chart />
+
+## By the numbers
+
+<Numbers />
+
+## Why it matters
+
+A long line can mean more selling later. It can also mean large holders are only moving to a new provider.
+
+The size of the line matters less than where the coins go next. Moving to a new provider changes nothing for the price.
+
+<Fact>To run your own Ethereum validator, you need at least 32 ETH.</Fact>
+
+## What could happen next
+
+<Outcomes />
+
+Check where the coins go when they come out. Exchange wallets hint at selling.
+
+## Questions
+
+<Question ask="Do I still earn while I wait?">
+	You earn for part of the wait. The exact time depends on where you are in the line.
+</Question>
+
+<Question ask="Can I skip the line?">
+	Some services swap your staked ETH for normal ETH right away, often for a small cost.
+</Question>

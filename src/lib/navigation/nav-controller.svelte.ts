@@ -1,5 +1,5 @@
 import { tick } from 'svelte';
-import { currentHomePage } from '$lib/stores/HomePageStore.js';
+import { currentHomePage } from '#lib/stores/HomePageStore.js';
 import { defaultNavId, navItems, type NavEntry, type NavItemId } from './nav-config.js';
 
 class NavController {

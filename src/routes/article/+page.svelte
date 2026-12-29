@@ -1,6 +1,6 @@
 <script lang="ts">
-	import StarSky from '$lib/ui/StarSky.svelte';
-	import ShaderCanvas from '$lib/ui/ShaderCanvas.svelte';
+	import StarSky from '#lib/ui/StarSky.svelte';
+	import ShaderCanvas from '#lib/ui/ShaderCanvas.svelte';
 </script>
 
 <svelte:head>

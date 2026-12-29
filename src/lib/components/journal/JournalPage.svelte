@@ -1,8 +1,8 @@
 <script lang="ts">
 	import ArticleCard from './ArticleCard.svelte';
 	import JournalToolbar from './JournalToolbar.svelte';
-	import { journalArticles } from '$lib/journal/journal-config.js';
-	import { journalController } from '$lib/journal/journal-controller.svelte.js';
+	import { journalArticles } from '#lib/journal/journal-config.js';
+	import { journalController } from '#lib/journal/journal-controller.svelte.js';
 </script>
 
 <main id="journal" class="journal-page">

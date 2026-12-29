@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { onMount, onDestroy } from 'svelte';
-	import { HomeController } from '$lib/home/home-controller.js';
-	import BlackHole from '$lib/ui/BlackHole.svelte';
+	import { HomeController } from '#lib/home/home-controller.js';
+	import BlackHole from '#lib/ui/BlackHole.svelte';
 
 	const state = $state({
 		pick: 0,
