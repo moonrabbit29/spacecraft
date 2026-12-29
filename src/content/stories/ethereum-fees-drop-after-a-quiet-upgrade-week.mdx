@@ -1,0 +1,73 @@
+---
+title: 'Ethereum fees drop after a quiet upgrade week'
+summary: 'Sending money on Ethereum costs less than it did before the upgrade, and small transfers are picking up again.'
+topic: 'Ethereum'
+coin: 'ETH'
+date: '2026-01-31'
+image: '/stories/eth-fees.webp'
+brief:
+  - 'Sending ETH costs less than it did before the upgrade.'
+  - 'Small transfers are rising again.'
+  - 'The real test comes on a busy day.'
+figures:
+  columns: ['Now', 'Before']
+  rows:
+    - label: 'Average transfer fee'
+      now: '$0.38'
+      before: '$1.12'
+    - label: 'Daily transactions'
+      now: '1.46M'
+      before: '1.21M'
+    - label: 'Transfers under $100'
+      now: '31%'
+      before: '22%'
+outcomes:
+  - when: 'Traffic climbs and fees stay low'
+    then: 'The upgrade works as planned, and more apps move back.'
+  - when: 'Traffic climbs and fees jump'
+    then: 'The relief was only a quiet week.'
+  - when: 'Traffic stays flat'
+    then: 'Lower fees help users, but they are not bringing in new ones yet.'
+---
+
+<script>
+	import { Chart, Fact, Numbers, Outcomes, Question } from '$lib/design/story/index.js';
+</script>
+
+## What happened
+
+The upgrade went live without trouble, and fees began to slide within a day. A simple transfer now costs a small part of what it did last week.
+
+People noticed. Transfers under $100, which had almost disappeared from the main network, are growing for the first time in months.
+
+<Chart />
+
+## By the numbers
+
+<Numbers />
+
+## Why it matters
+
+Lower fees help people who move small amounts, where a high fee eats most of the value. Their return is an early sign of real use.
+
+Cheap transfers also bring back smaller apps, such as games and tipping, that made no sense when every click cost a dollar.
+
+<Fact>
+	Part of every Ethereum fee is destroyed instead of paid out. That has been true since August 2021.
+</Fact>
+
+## What could happen next
+
+<Outcomes />
+
+The next test is a busy day. If fees stay low when traffic climbs, the upgrade has done its job.
+
+## Questions
+
+<Question ask="Do I need to do anything?">
+	No. Your wallet and your coins work the same way as before.
+</Question>
+
+<Question ask="Will fees rise again?">
+	They can. Fees go up when many people want to use the network at the same moment.
+</Question>

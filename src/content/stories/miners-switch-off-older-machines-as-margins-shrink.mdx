@@ -1,0 +1,74 @@
+---
+title: 'Miners switch off older machines as margins shrink'
+summary: 'Running an old machine now costs more than the Bitcoin it earns, so some are going dark.'
+topic: 'Bitcoin'
+coin: 'BTC'
+date: '2026-01-30'
+image: '/stories/mining-hall.webp'
+brief:
+  - 'Older mining machines now cost more than they earn.'
+  - 'Some miners are switching them off.'
+  - 'Miners who need cash may sell coins.'
+figures:
+  columns: ['Now', 'Before']
+  rows:
+    - label: 'Earned per unit of power'
+      now: '$0.049'
+      before: '$0.056'
+    - label: 'Network computing power'
+      now: '−3.4%'
+      before: '+1.2%'
+    - label: 'Coins sold by miners'
+      now: '7,900'
+      before: '5,300'
+outcomes:
+  - when: 'Mining gets easier'
+    then: 'The remaining miners earn more and sell less.'
+  - when: 'The price rises'
+    then: 'Old machines come back on.'
+  - when: 'Neither happens'
+    then: 'More miners sell coins to pay their bills.'
+---
+
+<script>
+	import { Chart, Fact, Numbers, Outcomes, Question } from '$lib/design/story/index.js';
+</script>
+
+## What happened
+
+Mining got harder while the price stood still, so each machine earns less. For the oldest ones, the power bill is now bigger than the reward.
+
+Large miners are replacing them. Small miners, who often pay more for power, are simply turning them off.
+
+<Chart />
+
+## By the numbers
+
+<Numbers />
+
+## Why it matters
+
+Miners who run short of cash sell the coins they hold. A long squeeze can put steady pressure on the price.
+
+It can also be healthy. When weak machines leave, the ones that stay earn a little more, and the network settles.
+
+<Fact>
+	Bitcoin checks its own difficulty every 2,016 blocks, or about every two weeks, and makes mining
+	easier if machines have left.
+</Fact>
+
+## What could happen next
+
+<Outcomes />
+
+The network makes mining easier when machines leave. The next adjustment shows how many have gone.
+
+## Questions
+
+<Question ask="Is Bitcoin less safe now?">
+	The network is still very large. A drop of a few percent is normal.
+</Question>
+
+<Question ask="Can I mine at home?">
+	You can, but at normal home power prices it rarely pays.
+</Question>

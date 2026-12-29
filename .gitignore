@@ -26,3 +26,7 @@ vite.config.ts.timestamp-*
 
 *storybook.log
 storybook-static
+
+# Unpublished report data: keep it on your own computer
+/src/content/*.local.ts
+/src/content/stories.local/

@@ -1,0 +1,74 @@
+---
+title: 'Lending app pauses one market after a bad price'
+summary: 'A price feed showed the wrong number for a few minutes, and the app stopped new loans to stay safe.'
+topic: 'DeFi'
+coin: 'ETH'
+date: '2026-01-30'
+image: '/stories/lending-pause.webp'
+brief:
+  - 'A price feed showed a wrong number for a few minutes.'
+  - 'The app stopped new loans in one market.'
+  - 'Other markets kept working.'
+figures:
+  columns: ['Now', 'Before']
+  rows:
+    - label: 'Minutes with a wrong price'
+      now: '6'
+      before: '0'
+    - label: 'Loans closed by mistake'
+      now: '14'
+      before: '0'
+    - label: 'Markets paused'
+      now: '1'
+      before: '0'
+outcomes:
+  - when: 'The team pays people back'
+    then: 'Trust returns quickly.'
+  - when: 'The report blames the feed'
+    then: 'Other apps may change where they get prices.'
+  - when: 'No report appears'
+    then: 'People move their coins to another app.'
+---
+
+<script>
+	import { Chart, Fact, Numbers, Outcomes, Question } from '$lib/design/story/index.js';
+</script>
+
+## What happened
+
+The feed sent a price far below the real one. The app noticed the gap and paused new loans in that market.
+
+The price was correct again within minutes. The pause stayed on longer so the team could check every loan.
+
+<Chart />
+
+## By the numbers
+
+<Numbers />
+
+## Why it matters
+
+A wrong price can close healthy loans by mistake. A short pause protects the people who borrowed.
+
+Lending apps act by themselves. A wrong number for a minute can do real harm, so a quick stop is a good sign.
+
+<Fact>
+	Most loans in these apps are backed by more than they are worth. You lock up more value than you
+	borrow.
+</Fact>
+
+## What could happen next
+
+<Outcomes />
+
+Look for a full report from the team, and for whether anyone affected gets their money back.
+
+## Questions
+
+<Question ask="Are my coins stuck?">
+	The pause was for new loans. People could still pay back and take out coins.
+</Question>
+
+<Question ask="Could it happen again?">
+	Yes. Apps lower the risk by checking several prices at once.
+</Question>
