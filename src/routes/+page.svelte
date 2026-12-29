@@ -2,16 +2,16 @@
 	import { afterNavigate, goto } from '$app/navigation';
 	import { resolve } from '$app/paths';
 	import { onMount, tick } from 'svelte';
-	import '$lib/design/design.css';
-	import { candles } from '$lib/design/candles.js';
-	import CoinTag from '$lib/design/CoinTag.svelte';
-	import { fits, FrontEngine, type Way } from '$lib/design/engine/front.js';
-	import type { Navbar } from '$lib/design/engine/navbar.js';
-	import Footer from '$lib/design/Footer.svelte';
-	import { DOWN, ink, meta, percent, UP } from '$lib/design/format.js';
-	import Header from '$lib/design/Header.svelte';
-	import TelegramIcon from '$lib/design/TelegramIcon.svelte';
-	import type { StoryCard } from '$lib/design/types.js';
+	import '#lib/design/design.css';
+	import { candles } from '#lib/design/candles.js';
+	import CoinTag from '#lib/design/CoinTag.svelte';
+	import { fits, FrontEngine, type Way } from '#lib/design/engine/front.js';
+	import type { Navbar } from '#lib/design/engine/navbar.js';
+	import Footer from '#lib/design/Footer.svelte';
+	import { DOWN, ink, meta, percent, UP } from '#lib/design/format.js';
+	import Header from '#lib/design/Header.svelte';
+	import TelegramIcon from '#lib/design/TelegramIcon.svelte';
+	import type { StoryCard } from '#lib/design/types.js';
 
 	let { data } = $props();
 
@@ -222,7 +222,8 @@
 	});
 
 	// the opening burst belongs to a first visit, not to coming back from a story
-	afterNavigate(({ type, to }) => {
+	afterNavigate(({ type, to, shallow }) => {
+		if (shallow && type === 'goto') return;
 		if (type === 'enter' && !to?.url.hash) engine?.welcome();
 		document.documentElement.classList.remove('sc-wait');
 	});

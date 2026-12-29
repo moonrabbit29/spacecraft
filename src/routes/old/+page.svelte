@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import StarSky from '$lib/ui/StarSky.svelte';
-	import BlackHole from '$lib/ui/BlackHole.svelte';
-	import SiteMenu from '$lib/ui/SiteMenu.svelte';
+	import StarSky from '#lib/ui/StarSky.svelte';
+	import BlackHole from '#lib/ui/BlackHole.svelte';
+	import SiteMenu from '#lib/ui/SiteMenu.svelte';
 
 	const SEEN_KEY = 'spacecraft:sigcard-seen';
 	let settled = $state(false);

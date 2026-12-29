@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { currentHomePage } from '$lib/stores/HomePageStore.js';
-	import { navController } from '$lib/navigation/nav-controller.svelte';
+	import { currentHomePage } from '#lib/stores/HomePageStore.js';
+	import { navController } from '#lib/navigation/nav-controller.svelte.js';
 
 	$effect(() => {
 		navController.syncPage($currentHomePage);

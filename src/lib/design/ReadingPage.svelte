@@ -5,15 +5,15 @@
 	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
 	import { onMount } from 'svelte';
-	import '$lib/design/design.css';
-	import CoinTag from '$lib/design/CoinTag.svelte';
-	import type { Navbar } from '$lib/design/engine/navbar.js';
-	import { StoryEngine } from '$lib/design/engine/story.js';
-	import Footer from '$lib/design/Footer.svelte';
-	import { ink, longDate, percent } from '$lib/design/format.js';
-	import Header from '$lib/design/Header.svelte';
-	import Share from '$lib/design/Share.svelte';
-	import type { Coin } from '$lib/design/types.js';
+	import '#lib/design/design.css';
+	import CoinTag from '#lib/design/CoinTag.svelte';
+	import type { Navbar } from '#lib/design/engine/navbar.js';
+	import { StoryEngine } from '#lib/design/engine/story.js';
+	import Footer from '#lib/design/Footer.svelte';
+	import { ink, longDate, percent } from '#lib/design/format.js';
+	import Header from '#lib/design/Header.svelte';
+	import Share from '#lib/design/Share.svelte';
+	import type { Coin } from '#lib/design/types.js';
 	import type { ResolvedPathname } from '$app/types';
 	import type { Snippet } from 'svelte';
 
@@ -134,7 +134,8 @@
 
 	// the first call is for the page it opened with; later ones came from another one like it
 	let arrived = false;
-	afterNavigate(() => {
+	afterNavigate(({ shallow, type }) => {
+		if (shallow && type === 'goto') return;
 		if (arrived) engine?.land();
 		arrived = true;
 	});
@@ -177,7 +178,7 @@
 						aria-label="You are here"
 						style="display: flex; gap: 10px; font-size: var(--t6); color: rgba(238,243,242,.82)"
 					>
-						<a href={resolve('/#top')} style="text-decoration: none">Front page</a><span
+						<a href={resolve('#top')} style="text-decoration: none">Front page</a><span
 							aria-hidden="true">/</span
 						><a href={section.href} style="color: #FF9A78; text-decoration: none">{section.name}</a
 						><span style="margin-left: -10px"

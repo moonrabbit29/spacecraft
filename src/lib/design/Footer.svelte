@@ -32,30 +32,30 @@
 		style="position: relative; display: grid; grid-template-columns: minmax(0, 1.9fr) repeat(4, minmax(0, 1fr)); gap: 40px 32px"
 	>
 		<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 16px">
-			<a href={resolve('/#top')} aria-label="Spacecraft, back to the top" class="logo"><Logo /></a>
+			<a href={resolve('#top')} aria-label="Spacecraft, back to the top" class="logo"><Logo /></a>
 			<p style="margin: 0; max-width: 19em; font-size: var(--t5); line-height: 1.5; color: #A3B0AD">
 				Market news in plain words, and opinions that say how sure they are.
 			</p>
 		</div>
 		<nav aria-label="News">
 			{@render title('News')}
-			<a class="fl" href={resolve('/#latest')}>Latest</a>
-			<a class="fl" href={resolve('/#picks')}>Editor's pick</a>
-			<a class="fl" href={resolve('/#picks')}>More to read</a>
+			<a class="fl" href={resolve('#latest')}>Latest</a>
+			<a class="fl" href={resolve('#picks')}>Editor's pick</a>
+			<a class="fl" href={resolve('#picks')}>More to read</a>
 		</nav>
 		<nav aria-label="Trading">
 			{@render title('Trading')}
-			<a class="fl" href={resolve('/#signals')}>Opinions</a>
-			<a class="fl" href={resolve('/#markets')}>Markets</a>
+			<a class="fl" href={resolve('#signals')}>Opinions</a>
+			<a class="fl" href={resolve('#markets')}>Markets</a>
 		</nav>
 		<nav aria-label="Learn">
 			{@render title('Learn')}
-			<a class="fl" href={resolve('/#guides')}>Read a candle</a>
-			<a class="fl" href={resolve('/#guides')}>Guides</a>
+			<a class="fl" href={resolve('#guides')}>Read a candle</a>
+			<a class="fl" href={resolve('#guides')}>Guides</a>
 		</nav>
 		<nav aria-label="Follow">
 			{@render title('Follow')}
-			<a class="fl" href={resolve('/#telegram')}>Telegram</a>
+			<a class="fl" href={resolve('#telegram')}>Telegram</a>
 			<a class="fl" href="https://www.instagram.com/arfianaarya" target="_blank" rel="noopener"
 				>Instagram ↗</a
 			>

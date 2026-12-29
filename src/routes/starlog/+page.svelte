@@ -1,7 +1,7 @@
 <script lang="ts">
-	import SiteMenu from '$lib/ui/SiteMenu.svelte';
-	import StarSky from '$lib/ui/StarSky.svelte';
-	import BlackHole from '$lib/ui/BlackHole.svelte';
+	import SiteMenu from '#lib/ui/SiteMenu.svelte';
+	import StarSky from '#lib/ui/StarSky.svelte';
+	import BlackHole from '#lib/ui/BlackHole.svelte';
 </script>
 
 <svelte:head>

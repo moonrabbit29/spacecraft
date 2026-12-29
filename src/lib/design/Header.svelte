@@ -70,7 +70,7 @@
 		{#each sections as { id, name } (id)}
 			<a
 				class="nav"
-				href={resolve(`/#${id}`)}
+				href={resolve(`#${id}`)}
 				aria-current={current === id}
 				onclick={() => pick(id)}>{name}</a
 			>
@@ -89,7 +89,7 @@
 				/></svg
 			><span>{today}</span>
 		</p>
-		<a class="go" href={resolve('/#telegram')} onclick={() => pick('telegram')}
+		<a class="go" href={resolve('#telegram')} onclick={() => pick('telegram')}
 			><TelegramIcon /><span>Join<span class="lg">&nbsp;on Telegram</span></span></a
 		>
 	</div>

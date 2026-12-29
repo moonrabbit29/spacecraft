@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { ink, percent, shortDate } from '$lib/design/format.js';
-	import PriceChart from '$lib/design/PriceChart.svelte';
-	import ReadingPage from '$lib/design/ReadingPage.svelte';
-	import TelegramIcon from '$lib/design/TelegramIcon.svelte';
-	import type { CheckCard } from '$lib/design/types.js';
-	import YearRange from '$lib/design/YearRange.svelte';
+	import { ink, percent, shortDate } from '#lib/design/format.js';
+	import PriceChart from '#lib/design/PriceChart.svelte';
+	import ReadingPage from '#lib/design/ReadingPage.svelte';
+	import TelegramIcon from '#lib/design/TelegramIcon.svelte';
+	import type { CheckCard } from '#lib/design/types.js';
+	import YearRange from '#lib/design/YearRange.svelte';
 
 	let { data } = $props();
 
@@ -74,7 +74,7 @@
 	minutes={1}
 	byline={data.labels.byline}
 	{coin}
-	section={{ name: 'Markets', href: resolve('/#markets') }}
+	section={{ name: 'Markets', href: resolve('#markets') }}
 	inside="In this chart check"
 	{headings}
 	related={data.related.map(card)}
@@ -153,7 +153,7 @@
 				Not a forecast
 			</p>
 			<p style="margin: 8px 0 18px; font-size: var(--t5); color: #A3B0AD">{data.labels.check}</p>
-			<a class="go" href={resolve('/#telegram')}><TelegramIcon />Get the daily brief</a>
+			<a class="go" href={resolve('#telegram')}><TelegramIcon />Get the daily brief</a>
 		</div>
 	{/snippet}
 </ReadingPage>

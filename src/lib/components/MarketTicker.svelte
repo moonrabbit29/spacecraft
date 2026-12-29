@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { tickerItems } from '$lib/ticker/ticker-config.js';
+	import { tickerItems } from '#lib/ticker/ticker-config.js';
 </script>
 
 <aside class="ticker-strip" aria-label="Live market ticker">

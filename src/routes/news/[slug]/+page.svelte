@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { meta } from '$lib/design/format.js';
-	import ReadingPage from '$lib/design/ReadingPage.svelte';
-	import { setStoryContext } from '$lib/design/story/context.js';
-	import TelegramIcon from '$lib/design/TelegramIcon.svelte';
-	import type { StoryCard } from '$lib/design/types.js';
+	import { meta } from '#lib/design/format.js';
+	import ReadingPage from '#lib/design/ReadingPage.svelte';
+	import { setStoryContext } from '#lib/design/story/context.js';
+	import TelegramIcon from '#lib/design/TelegramIcon.svelte';
+	import type { StoryCard } from '#lib/design/types.js';
 
 	let { data } = $props();
 
@@ -46,7 +46,7 @@
 	minutes={data.minutes}
 	byline={data.labels.byline}
 	{coin}
-	section={{ name: story.topic, href: resolve('/#latest') }}
+	section={{ name: story.topic, href: resolve('#latest') }}
 	inside="In this story"
 	{headings}
 	related={data.related.map(card)}
@@ -96,7 +96,7 @@
 				{opinion.title}
 			</p>
 			<p style="margin: 8px 0 18px; font-size: var(--t5); color: #A3B0AD">{opinion.text}</p>
-			<a class="go" href={resolve('/#telegram')}><TelegramIcon />Get the daily brief</a>
+			<a class="go" href={resolve('#telegram')}><TelegramIcon />Get the daily brief</a>
 		</div>
 	{/snippet}
 </ReadingPage>
